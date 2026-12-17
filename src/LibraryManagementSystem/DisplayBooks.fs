@@ -28,7 +28,7 @@ let countBooks (library: Library) : int * int * int =
 /// The books that should currently be shown (respects the search filter).
 let visibleBooks (state: AppState) : Book list =
     if state.Filter = "" then allBooks state.Books
-    else searchByTitle state.Filter state.Books
+    else search state.Filter state.Books
 
 // ---------------------- save / load ----------------------
 
